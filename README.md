@@ -1,6 +1,6 @@
 # 👨🏻‍💻 Matheus Cavalcanti
 
-**`Desenvolvedor em formação Junior`**
+**`Desenvolvedor Junior`**
 
 Me chamo Matheus Cavalcanti Vital de Sousa, tenho 18 anos e sou natural de São Paulo. Formado em técnico de Desenvolvimento de Sistemas na Etec Rodrigues de abreu, em Bauru. Atuo como auxiliar de TI e, curso atualmente Engenharia de software pela ITE, em bauru. 
 
